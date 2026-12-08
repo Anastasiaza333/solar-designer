@@ -1,0 +1,98 @@
+
+{
+  "panels": [
+    {
+      "id": 1,
+      "model": "Solar Panel 450W",
+      "power": 0.45,
+      "area": 2.0,
+      "price": 3200,
+      "voltage": 35,
+      "cold_voc": 45,
+      "current": 12.86
+    },
+    {
+      "id": 2,
+      "model": "Solar Panel 550W",
+      "power": 0.55,
+      "area": 2.5,
+      "price": 4000,
+      "voltage": 42,
+      "cold_voc": 55,
+      "current": 13.1
+    },
+    {
+      "id": 3,
+      "model": "Solar Panel 600W",
+      "power": 0.6,
+      "area": 2.7,
+      "price": 4500,
+      "voltage": 44,
+      "cold_voc": 57,
+      "current": 13.64
+    }
+  ],
+  "inverters": [
+    {
+      "id": 1,
+      "model": "Grid Inverter 5kW",
+      "power": 5,
+      "type": "grid",
+      "price": 30000,
+      "mppt_min": 120,
+      "mppt_max": 500,
+      "max_voltage": 600,
+      "max_current": 16,
+      "mppt_count": 2
+    },
+    {
+      "id": 2,
+      "model": "Hybrid Inverter 6kW",
+      "power": 6,
+      "type": "hybrid",
+      "price": 55000,
+      "mppt_min": 120,
+      "mppt_max": 500,
+      "max_voltage": 600,
+      "max_current": 16,
+      "mppt_count": 2,
+      "battery_voltage": 48
+    },
+    {
+      "id": 3,
+      "model": "Hybrid Inverter 8kW",
+      "power": 8,
+      "type": "hybrid",
+      "price": 65000,
+      "mppt_min": 120,
+      "mppt_max": 500,
+      "max_voltage": 600,
+      "max_current": 16,
+      "mppt_count": 2,
+      "battery_voltage": 48
+    }
+  ],
+  "batteries": [
+    {
+      "id": 1,
+      "model": "LiFePO4 Battery 5kWh",
+      "capacity": 5,
+      "voltage": 48,
+      "dod": 0.9,
+      "efficiency": 0.95,
+      "price": 40000
+    }
+  ],
+  "regions": {
+    "Львів": 1150,
+    "Київ": 1200,
+    "Одеса": 1350,
+    "Харків": 1250,
+    "Дніпро": 1300
+  },
+  "monthly_irradiation": [
+    30, 45, 90, 120, 145, 155,
+    160, 140, 110, 80, 45, 30
+  ],
+  "installation_cost": 30000
+}
